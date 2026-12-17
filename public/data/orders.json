@@ -1,6 +1,6 @@
 {
   "title": "EU STEEL TRQ 판재류 소진 현황",
-  "generated_at_utc": "2026-12-16T12:04:24.648715+00:00",
+  "generated_at_utc": "2026-12-17T06:52:25.267070+00:00",
   "source": "https://ec.europa.eu/taxation_customs/dds2/taric/quota_consultation.jsp?Lang=en",
   "year_filter": 2026,
   "categories": [
@@ -41,7 +41,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099801",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 160573.74,
             "unit": "MT",
@@ -132,7 +132,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099802",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 137884.78,
             "unit": "MT",
@@ -223,7 +223,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099803",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 149318.61,
             "unit": "MT",
@@ -314,21 +314,21 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099804",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 69730.64,
             "unit": "MT",
             "raw": "69730.64 MT"
           },
           "used_amount_mt": {
-            "value": 28133.61,
+            "value": 28134.19,
             "unit": "MT",
-            "raw": "28133.61 MT"
+            "raw": "28134.19 MT"
           },
           "balance_mt": {
-            "value": 41597.03,
+            "value": 41596.45,
             "unit": "MT",
-            "raw": "41597.03 MT"
+            "raw": "41596.45 MT"
           },
           "validity_period": "01-10-2026\n-\n31-12-2026",
           "origin": "European Union\nTaiwan",
@@ -343,25 +343,25 @@
             "raw": "121439525 Kilogram"
           },
           "balance": {
-            "value": 41597026.0,
+            "value": 41596450.0,
             "unit": "Kilogram",
-            "raw": "41597026 Kilogram"
+            "raw": "41596450 Kilogram"
           },
           "used_amount": {
-            "value": 28133614.0,
+            "value": 28134190.0,
             "unit": "Kilogram",
-            "raw": "28133614.0"
+            "raw": "28134190.0"
           },
           "utilization_pct": 40.35,
           "exhaustion_date": "",
           "critical": "No",
-          "last_import_date": "11-12-2026",
-          "last_allocation_date": "15-12-2026",
-          "awaiting_allocation": "2348166",
+          "last_import_date": "14-12-2026",
+          "last_allocation_date": "16-12-2026",
+          "awaiting_allocation": "15602870",
           "awaiting_allocation_mt": {
-            "value": 2348.17,
+            "value": 15602.87,
             "unit": "MT",
-            "raw": "2348.17 MT"
+            "raw": "15602.87 MT"
           },
           "blocking_period": "",
           "suspension_period": "",
@@ -405,21 +405,21 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099805",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 120882.35,
             "unit": "MT",
             "raw": "120882.35 MT"
           },
           "used_amount_mt": {
-            "value": -12008.32,
+            "value": -11964.02,
             "unit": "MT",
-            "raw": "-12008.32 MT"
+            "raw": "-11964.02 MT"
           },
           "balance_mt": {
-            "value": 132890.67,
+            "value": 132846.37,
             "unit": "MT",
-            "raw": "132890.67 MT"
+            "raw": "132846.37 MT"
           },
           "validity_period": "01-10-2026\n-\n31-12-2026",
           "origin": "European Union\nUkraine",
@@ -434,25 +434,25 @@
             "raw": "149274247 Kilogram"
           },
           "balance": {
-            "value": 132890672.0,
+            "value": 132846372.0,
             "unit": "Kilogram",
-            "raw": "132890672 Kilogram"
+            "raw": "132846372 Kilogram"
           },
           "used_amount": {
-            "value": -12008322.0,
+            "value": -11964022.0,
             "unit": "Kilogram",
-            "raw": "-12008322.0"
+            "raw": "-11964022.0"
           },
-          "utilization_pct": -9.93,
+          "utilization_pct": -9.9,
           "exhaustion_date": "",
           "critical": "No",
-          "last_import_date": "10-12-2026",
-          "last_allocation_date": "14-12-2026",
-          "awaiting_allocation": "44300",
+          "last_import_date": "14-12-2026",
+          "last_allocation_date": "16-12-2026",
+          "awaiting_allocation": "24780",
           "awaiting_allocation_mt": {
-            "value": 44.3,
+            "value": 24.78,
             "unit": "MT",
-            "raw": "44.30 MT"
+            "raw": "24.78 MT"
           },
           "blocking_period": "",
           "suspension_period": "",
@@ -496,21 +496,21 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099806",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 115457.52,
             "unit": "MT",
             "raw": "115457.52 MT"
           },
           "used_amount_mt": {
-            "value": 97188.54,
+            "value": 98555.56,
             "unit": "MT",
-            "raw": "97188.54 MT"
+            "raw": "98555.56 MT"
           },
           "balance_mt": {
-            "value": 18268.98,
+            "value": 16901.96,
             "unit": "MT",
-            "raw": "18268.98 MT"
+            "raw": "16901.96 MT"
           },
           "validity_period": "01-10-2026\n-\n31-12-2026",
           "origin": "European Union\nKorea, Republic of (South Korea)",
@@ -525,25 +525,25 @@
             "raw": "125696801 Kilogram"
           },
           "balance": {
-            "value": 18268982.0,
+            "value": 16901962.0,
             "unit": "Kilogram",
-            "raw": "18268982 Kilogram"
+            "raw": "16901962 Kilogram"
           },
           "used_amount": {
-            "value": 97188538.0,
+            "value": 98555558.0,
             "unit": "Kilogram",
-            "raw": "97188538.0"
+            "raw": "98555558.0"
           },
-          "utilization_pct": 84.18,
+          "utilization_pct": 85.36,
           "exhaustion_date": "",
           "critical": "No",
-          "last_import_date": "11-12-2026",
-          "last_allocation_date": "15-12-2026",
-          "awaiting_allocation": "1603210",
+          "last_import_date": "14-12-2026",
+          "last_allocation_date": "16-12-2026",
+          "awaiting_allocation": "236190",
           "awaiting_allocation_mt": {
-            "value": 1603.21,
+            "value": 236.19,
             "unit": "MT",
-            "raw": "1603.21 MT"
+            "raw": "236.19 MT"
           },
           "blocking_period": "",
           "suspension_period": "",
@@ -587,7 +587,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099807",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 103743.08,
             "unit": "MT",
@@ -678,7 +678,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099808",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 101232.21,
             "unit": "MT",
@@ -769,21 +769,21 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099809",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 64523.65,
             "unit": "MT",
             "raw": "64523.65 MT"
           },
           "used_amount_mt": {
-            "value": 52467.23,
+            "value": 53518.22,
             "unit": "MT",
-            "raw": "52467.23 MT"
+            "raw": "53518.22 MT"
           },
           "balance_mt": {
-            "value": 12056.42,
+            "value": 11005.43,
             "unit": "MT",
-            "raw": "12056.42 MT"
+            "raw": "11005.43 MT"
           },
           "validity_period": "01-10-2026\n-\n31-12-2026",
           "origin": "European Union\nSerbia",
@@ -798,25 +798,25 @@
             "raw": "66058652.5 Kilogram"
           },
           "balance": {
-            "value": 12056423.444,
+            "value": 11005429.444,
             "unit": "Kilogram",
-            "raw": "12056423.444 Kilogram"
+            "raw": "11005429.444 Kilogram"
           },
           "used_amount": {
-            "value": 52467226.56,
+            "value": 53518220.56,
             "unit": "Kilogram",
-            "raw": "52467226.56"
+            "raw": "53518220.56"
           },
-          "utilization_pct": 81.31,
+          "utilization_pct": 82.94,
           "exhaustion_date": "",
           "critical": "No",
-          "last_import_date": "11-12-2026",
-          "last_allocation_date": "15-12-2026",
-          "awaiting_allocation": "1028084",
+          "last_import_date": "14-12-2026",
+          "last_allocation_date": "16-12-2026",
+          "awaiting_allocation": "30995",
           "awaiting_allocation_mt": {
-            "value": 1028.08,
+            "value": 31.0,
             "unit": "MT",
-            "raw": "1028.08 MT"
+            "raw": "31.00 MT"
           },
           "blocking_period": "",
           "suspension_period": "",
@@ -860,7 +860,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099500",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 120920.56,
             "unit": "MT",
@@ -903,11 +903,11 @@
           "critical": "Yes",
           "last_import_date": "01-10-2026",
           "last_allocation_date": "10-12-2026",
-          "awaiting_allocation": "7680",
+          "awaiting_allocation": "15394",
           "awaiting_allocation_mt": {
-            "value": 7.68,
+            "value": 15.39,
             "unit": "MT",
-            "raw": "7.68 MT"
+            "raw": "15.39 MT"
           },
           "blocking_period": "05-12-2026\n-\n31-12-2026\n29-10-2026\n-\n13-11-2026\n06-10-2026\n-\n12-10-2026",
           "suspension_period": "",
@@ -951,7 +951,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099701",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 42512.75,
             "unit": "MT",
@@ -1042,21 +1042,21 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099705",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 38481.14,
             "unit": "MT",
             "raw": "38481.14 MT"
           },
           "used_amount_mt": {
-            "value": -15357.6,
+            "value": -15323.4,
             "unit": "MT",
-            "raw": "-15357.60 MT"
+            "raw": "-15323.40 MT"
           },
           "balance_mt": {
-            "value": 53838.74,
+            "value": 53804.54,
             "unit": "MT",
-            "raw": "53838.74 MT"
+            "raw": "53804.54 MT"
           },
           "validity_period": "01-10-2026\n-\n31-12-2026",
           "origin": "European Union\nUnited Kingdom",
@@ -1071,25 +1071,25 @@
             "raw": "70385438.069 Kilogram"
           },
           "balance": {
-            "value": 53838743.276,
+            "value": 53804538.276,
             "unit": "Kilogram",
-            "raw": "53838743.276 Kilogram"
+            "raw": "53804538.276 Kilogram"
           },
           "used_amount": {
-            "value": -15357603.28,
+            "value": -15323398.28,
             "unit": "Kilogram",
-            "raw": "-15357603.28"
+            "raw": "-15323398.28"
           },
-          "utilization_pct": -39.91,
+          "utilization_pct": -39.82,
           "exhaustion_date": "",
           "critical": "No",
-          "last_import_date": "11-12-2026",
-          "last_allocation_date": "15-12-2026",
-          "awaiting_allocation": "39526",
+          "last_import_date": "14-12-2026",
+          "last_allocation_date": "16-12-2026",
+          "awaiting_allocation": "5972",
           "awaiting_allocation_mt": {
-            "value": 39.53,
+            "value": 5.97,
             "unit": "MT",
-            "raw": "39.53 MT"
+            "raw": "5.97 MT"
           },
           "blocking_period": "",
           "suspension_period": "",
@@ -1133,7 +1133,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099702",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 31834.46,
             "unit": "MT",
@@ -1224,7 +1224,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099810",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 11830.05,
             "unit": "MT",
@@ -1315,7 +1315,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099811",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 9545.08,
             "unit": "MT",
@@ -1406,21 +1406,21 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099704",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 5472.5,
             "unit": "MT",
             "raw": "5472.50 MT"
           },
           "used_amount_mt": {
-            "value": -4877.21,
+            "value": -4862.28,
             "unit": "MT",
-            "raw": "-4877.21 MT"
+            "raw": "-4862.28 MT"
           },
           "balance_mt": {
-            "value": 10349.71,
+            "value": 10334.78,
             "unit": "MT",
-            "raw": "10349.71 MT"
+            "raw": "10334.78 MT"
           },
           "validity_period": "01-10-2026\n-\n31-12-2026",
           "origin": "European Union\nSwitzerland",
@@ -1435,25 +1435,25 @@
             "raw": "10570410.5 Kilogram"
           },
           "balance": {
-            "value": 10349714.38,
+            "value": 10334782.38,
             "unit": "Kilogram",
-            "raw": "10349714.38 Kilogram"
+            "raw": "10334782.38 Kilogram"
           },
           "used_amount": {
-            "value": -4877214.38,
+            "value": -4862282.38,
             "unit": "Kilogram",
-            "raw": "-4877214.38"
+            "raw": "-4862282.38"
           },
-          "utilization_pct": -89.12,
+          "utilization_pct": -88.85,
           "exhaustion_date": "",
           "critical": "No",
-          "last_import_date": "11-12-2026",
-          "last_allocation_date": "15-12-2026",
-          "awaiting_allocation": "14932",
+          "last_import_date": "14-12-2026",
+          "last_allocation_date": "16-12-2026",
+          "awaiting_allocation": "4853",
           "awaiting_allocation_mt": {
-            "value": 14.93,
+            "value": 4.85,
             "unit": "MT",
-            "raw": "14.93 MT"
+            "raw": "4.85 MT"
           },
           "blocking_period": "",
           "suspension_period": "",
@@ -1497,7 +1497,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099812",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 2377.67,
             "unit": "MT",
@@ -1588,21 +1588,21 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099703",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 3531.91,
             "unit": "MT",
             "raw": "3531.91 MT"
           },
           "used_amount_mt": {
-            "value": 3156.67,
+            "value": 3239.91,
             "unit": "MT",
-            "raw": "3156.67 MT"
+            "raw": "3239.91 MT"
           },
           "balance_mt": {
-            "value": 375.24,
+            "value": 292.0,
             "unit": "MT",
-            "raw": "375.24 MT"
+            "raw": "292.00 MT"
           },
           "validity_period": "01-10-2026\n-\n31-12-2026",
           "origin": "European Union\nNorth Macedonia",
@@ -1617,25 +1617,25 @@
             "raw": "3531910 Kilogram"
           },
           "balance": {
-            "value": 375235.4,
+            "value": 291996.4,
             "unit": "Kilogram",
-            "raw": "375235.4 Kilogram"
+            "raw": "291996.4 Kilogram"
           },
           "used_amount": {
-            "value": 3156674.6,
+            "value": 3239913.6,
             "unit": "Kilogram",
-            "raw": "3156674.6"
+            "raw": "3239913.6"
           },
-          "utilization_pct": 89.38,
+          "utilization_pct": 91.73,
           "exhaustion_date": "",
-          "critical": "No",
-          "last_import_date": "10-12-2026",
-          "last_allocation_date": "14-12-2026",
-          "awaiting_allocation": "83239",
+          "critical": "Yes",
+          "last_import_date": "14-12-2026",
+          "last_allocation_date": "16-12-2026",
+          "awaiting_allocation": "89928",
           "awaiting_allocation_mt": {
-            "value": 83.24,
+            "value": 89.93,
             "unit": "MT",
-            "raw": "83.24 MT"
+            "raw": "89.93 MT"
           },
           "blocking_period": "",
           "suspension_period": "",
@@ -1679,7 +1679,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099600",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 5564.01,
             "unit": "MT",
@@ -1770,7 +1770,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099700",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 4271.87,
             "unit": "MT",
@@ -1878,7 +1878,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099813",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 526.03,
             "unit": "MT",
@@ -1943,7 +1943,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099814",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 127.34,
             "unit": "MT",
@@ -2008,21 +2008,21 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099815",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 243.93,
             "unit": "MT",
             "raw": "243.93 MT"
           },
           "used_amount_mt": {
-            "value": 199.69,
+            "value": 206.84,
             "unit": "MT",
-            "raw": "199.69 MT"
+            "raw": "206.84 MT"
           },
           "balance_mt": {
-            "value": 44.24,
+            "value": 37.09,
             "unit": "MT",
-            "raw": "44.24 MT"
+            "raw": "37.09 MT"
           },
           "validity_period": "01-10-2026\n-\n31-12-2026",
           "origin": "European Union\nJapan",
@@ -2037,25 +2037,25 @@
             "raw": "250326 Kilogram"
           },
           "balance": {
-            "value": 44243.0,
+            "value": 37093.0,
             "unit": "Kilogram",
-            "raw": "44243 Kilogram"
+            "raw": "37093 Kilogram"
           },
           "used_amount": {
-            "value": 199687.0,
+            "value": 206837.0,
             "unit": "Kilogram",
-            "raw": "199687.0"
+            "raw": "206837.0"
           },
-          "utilization_pct": 81.86,
+          "utilization_pct": 84.79,
           "exhaustion_date": "",
           "critical": "No",
-          "last_import_date": "09-12-2026",
-          "last_allocation_date": "11-12-2026",
-          "awaiting_allocation": "7150",
+          "last_import_date": "14-12-2026",
+          "last_allocation_date": "16-12-2026",
+          "awaiting_allocation": "2555",
           "awaiting_allocation_mt": {
-            "value": 7.15,
+            "value": 2.56,
             "unit": "MT",
-            "raw": "7.15 MT"
+            "raw": "2.56 MT"
           },
           "blocking_period": "",
           "suspension_period": "",
@@ -2073,21 +2073,21 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099816",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 35.59,
             "unit": "MT",
             "raw": "35.59 MT"
           },
           "used_amount_mt": {
-            "value": -5.06,
+            "value": -5.05,
             "unit": "MT",
-            "raw": "-5.06 MT"
+            "raw": "-5.05 MT"
           },
           "balance_mt": {
-            "value": 40.65,
+            "value": 40.64,
             "unit": "MT",
-            "raw": "40.65 MT"
+            "raw": "40.64 MT"
           },
           "validity_period": "01-10-2026\n-\n31-12-2026",
           "origin": "China\nEuropean Union",
@@ -2102,25 +2102,25 @@
             "raw": "41029.588 Kilogram"
           },
           "balance": {
-            "value": 40649.878,
+            "value": 40637.878,
             "unit": "Kilogram",
-            "raw": "40649.878 Kilogram"
+            "raw": "40637.878 Kilogram"
           },
           "used_amount": {
-            "value": -5059.88,
+            "value": -5047.88,
             "unit": "Kilogram",
-            "raw": "-5059.88"
+            "raw": "-5047.88"
           },
-          "utilization_pct": -14.22,
+          "utilization_pct": -14.18,
           "exhaustion_date": "",
           "critical": "No",
-          "last_import_date": "16-11-2026",
-          "last_allocation_date": "18-11-2026",
-          "awaiting_allocation": "12",
+          "last_import_date": "14-12-2026",
+          "last_allocation_date": "16-12-2026",
+          "awaiting_allocation": "0",
           "awaiting_allocation_mt": {
-            "value": 0.01,
+            "value": 0.0,
             "unit": "MT",
-            "raw": "0.01 MT"
+            "raw": "0.00 MT"
           },
           "blocking_period": "",
           "suspension_period": "",
@@ -2138,7 +2138,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099501",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 106.52,
             "unit": "MT",
@@ -2181,11 +2181,11 @@
           "critical": "No",
           "last_import_date": "11-12-2026",
           "last_allocation_date": "15-12-2026",
-          "awaiting_allocation": "0",
+          "awaiting_allocation": "24297",
           "awaiting_allocation_mt": {
-            "value": 0.0,
+            "value": 24.3,
             "unit": "MT",
-            "raw": "0.00 MT"
+            "raw": "24.30 MT"
           },
           "blocking_period": "",
           "suspension_period": "",
@@ -2201,7 +2201,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099601",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 44.89,
             "unit": "MT",
@@ -2266,7 +2266,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099706",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 60.94,
             "unit": "MT",
@@ -2354,7 +2354,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099817",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 33586.54,
             "unit": "MT",
@@ -2438,7 +2438,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099818",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 67493.58,
             "unit": "MT",
@@ -2522,21 +2522,21 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099819",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 63652.67,
             "unit": "MT",
             "raw": "63652.67 MT"
           },
           "used_amount_mt": {
-            "value": 61883.42,
+            "value": 63027.77,
             "unit": "MT",
-            "raw": "61883.42 MT"
+            "raw": "63027.77 MT"
           },
           "balance_mt": {
-            "value": 1769.25,
+            "value": 624.9,
             "unit": "MT",
-            "raw": "1769.25 MT"
+            "raw": "624.90 MT"
           },
           "validity_period": "01-10-2026\n-\n31-12-2026",
           "origin": "European Union\nKorea, Republic of (South Korea)",
@@ -2551,25 +2551,25 @@
             "raw": "67856392.594 Kilogram"
           },
           "balance": {
-            "value": 1769252.789,
+            "value": 624902.789,
             "unit": "Kilogram",
-            "raw": "1769252.789 Kilogram"
+            "raw": "624902.789 Kilogram"
           },
           "used_amount": {
-            "value": 61883417.21,
+            "value": 63027767.21,
             "unit": "Kilogram",
-            "raw": "61883417.21"
+            "raw": "63027767.21"
           },
-          "utilization_pct": 97.22,
+          "utilization_pct": 99.02,
           "exhaustion_date": "",
           "critical": "Yes",
-          "last_import_date": "11-12-2026",
-          "last_allocation_date": "15-12-2026",
-          "awaiting_allocation": "2178420",
+          "last_import_date": "14-12-2026",
+          "last_allocation_date": "16-12-2026",
+          "awaiting_allocation": "1300740",
           "awaiting_allocation_mt": {
-            "value": 2178.42,
+            "value": 1300.74,
             "unit": "MT",
-            "raw": "2178.42 MT"
+            "raw": "1300.74 MT"
           },
           "blocking_period": "",
           "suspension_period": "",
@@ -2606,21 +2606,21 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099820",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 60152.91,
             "unit": "MT",
             "raw": "60152.91 MT"
           },
           "used_amount_mt": {
-            "value": 52174.71,
+            "value": 52222.35,
             "unit": "MT",
-            "raw": "52174.71 MT"
+            "raw": "52222.35 MT"
           },
           "balance_mt": {
-            "value": 7978.2,
+            "value": 7930.56,
             "unit": "MT",
-            "raw": "7978.20 MT"
+            "raw": "7930.56 MT"
           },
           "validity_period": "01-10-2026\n-\n31-12-2026",
           "origin": "European Union\nTürkiye",
@@ -2635,25 +2635,25 @@
             "raw": "62177630.676 Kilogram"
           },
           "balance": {
-            "value": 7978196.19,
+            "value": 7930561.19,
             "unit": "Kilogram",
-            "raw": "7978196.19 Kilogram"
+            "raw": "7930561.19 Kilogram"
           },
           "used_amount": {
-            "value": 52174713.81,
+            "value": 52222348.81,
             "unit": "Kilogram",
-            "raw": "52174713.81"
+            "raw": "52222348.81"
           },
-          "utilization_pct": 86.74,
+          "utilization_pct": 86.82,
           "exhaustion_date": "",
           "critical": "No",
-          "last_import_date": "11-12-2026",
-          "last_allocation_date": "15-12-2026",
-          "awaiting_allocation": "47635",
+          "last_import_date": "14-12-2026",
+          "last_allocation_date": "16-12-2026",
+          "awaiting_allocation": "819345",
           "awaiting_allocation_mt": {
-            "value": 47.63,
+            "value": 819.35,
             "unit": "MT",
-            "raw": "47.63 MT"
+            "raw": "819.35 MT"
           },
           "blocking_period": "",
           "suspension_period": "",
@@ -2690,7 +2690,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099821",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 19834.63,
             "unit": "MT",
@@ -2733,11 +2733,11 @@
           "critical": "No",
           "last_import_date": "11-12-2026",
           "last_allocation_date": "15-12-2026",
-          "awaiting_allocation": "0",
+          "awaiting_allocation": "11160",
           "awaiting_allocation_mt": {
-            "value": 0.0,
+            "value": 11.16,
             "unit": "MT",
-            "raw": "0.00 MT"
+            "raw": "11.16 MT"
           },
           "blocking_period": "",
           "suspension_period": "",
@@ -2774,7 +2774,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099822",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 29457.81,
             "unit": "MT",
@@ -2817,11 +2817,11 @@
           "critical": "No",
           "last_import_date": "09-12-2026",
           "last_allocation_date": "11-12-2026",
-          "awaiting_allocation": "0",
+          "awaiting_allocation": "5961",
           "awaiting_allocation_mt": {
-            "value": 0.0,
+            "value": 5.96,
             "unit": "MT",
-            "raw": "0.00 MT"
+            "raw": "5.96 MT"
           },
           "blocking_period": "",
           "suspension_period": "",
@@ -2858,7 +2858,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099823",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 26549.48,
             "unit": "MT",
@@ -2901,11 +2901,11 @@
           "critical": "No",
           "last_import_date": "09-12-2026",
           "last_allocation_date": "11-12-2026",
-          "awaiting_allocation": "0",
+          "awaiting_allocation": "5837",
           "awaiting_allocation_mt": {
-            "value": 0.0,
+            "value": 5.84,
             "unit": "MT",
-            "raw": "0.00 MT"
+            "raw": "5.84 MT"
           },
           "blocking_period": "",
           "suspension_period": "",
@@ -2942,7 +2942,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099502",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 33670.61,
             "unit": "MT",
@@ -3005,7 +3005,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099602",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 24933.92,
             "unit": "MT",
@@ -3048,11 +3048,11 @@
           "critical": "Yes",
           "last_import_date": "01-10-2026",
           "last_allocation_date": "10-12-2026",
-          "awaiting_allocation": "44276",
+          "awaiting_allocation": "63726",
           "awaiting_allocation_mt": {
-            "value": 44.28,
+            "value": 63.73,
             "unit": "MT",
-            "raw": "44.28 MT"
+            "raw": "63.73 MT"
           },
           "blocking_period": "05-12-2026\n-\n31-12-2026\n29-10-2026\n-\n13-11-2026",
           "suspension_period": "",
@@ -3087,21 +3087,21 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099707",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 21283.6,
             "unit": "MT",
             "raw": "21283.60 MT"
           },
           "used_amount_mt": {
-            "value": 21268.68,
+            "value": 21269.68,
             "unit": "MT",
-            "raw": "21268.68 MT"
+            "raw": "21269.68 MT"
           },
           "balance_mt": {
-            "value": 14.92,
+            "value": 13.92,
             "unit": "MT",
-            "raw": "14.92 MT"
+            "raw": "13.92 MT"
           },
           "validity_period": "01-10-2026\n-\n31-12-2026",
           "origin": "FTA partners",
@@ -3116,25 +3116,25 @@
             "raw": "21358893.692 Kilogram"
           },
           "balance": {
-            "value": 14918.692,
+            "value": 13924.692,
             "unit": "Kilogram",
-            "raw": "14918.692 Kilogram"
+            "raw": "13924.692 Kilogram"
           },
           "used_amount": {
-            "value": 21268681.31,
+            "value": 21269675.31,
             "unit": "Kilogram",
-            "raw": "21268681.31"
+            "raw": "21269675.31"
           },
           "utilization_pct": 99.93,
           "exhaustion_date": "",
           "critical": "Yes",
-          "last_import_date": "03-12-2026",
-          "last_allocation_date": "07-12-2026",
-          "awaiting_allocation": "994",
+          "last_import_date": "14-12-2026",
+          "last_allocation_date": "16-12-2026",
+          "awaiting_allocation": "0",
           "awaiting_allocation_mt": {
-            "value": 0.99,
+            "value": 0.0,
             "unit": "MT",
-            "raw": "0.99 MT"
+            "raw": "0.00 MT"
           },
           "blocking_period": "29-10-2026\n-\n13-11-2026",
           "suspension_period": "",
@@ -3171,7 +3171,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099709",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 1294.54,
             "unit": "MT",
@@ -3255,7 +3255,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099710",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 745.65,
             "unit": "MT",
@@ -3339,7 +3339,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099708",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 3533.82,
             "unit": "MT",
@@ -3382,11 +3382,11 @@
           "critical": "No",
           "last_import_date": "11-12-2026",
           "last_allocation_date": "15-12-2026",
-          "awaiting_allocation": "3147710",
+          "awaiting_allocation": "3182623",
           "awaiting_allocation_mt": {
-            "value": 3147.71,
+            "value": 3182.62,
             "unit": "MT",
-            "raw": "3147.71 MT"
+            "raw": "3182.62 MT"
           },
           "blocking_period": "",
           "suspension_period": "",
@@ -3440,7 +3440,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099824",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 77.95,
             "unit": "MT",
@@ -3510,7 +3510,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099825",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 19.56,
             "unit": "MT",
@@ -3580,7 +3580,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099826",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 4.98,
             "unit": "MT",
@@ -3650,7 +3650,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099827",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 8.69,
             "unit": "MT",
@@ -3720,7 +3720,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099503",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 29.05,
             "unit": "MT",
@@ -3783,7 +3783,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099603",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 7.27,
             "unit": "MT",
@@ -3853,7 +3853,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099711",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 5.43,
             "unit": "MT",
@@ -3941,7 +3941,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099828",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 11837.81,
             "unit": "MT",
@@ -4007,7 +4007,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099829",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 5166.66,
             "unit": "MT",
@@ -4073,7 +4073,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099830",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 15495.38,
             "unit": "MT",
@@ -4116,11 +4116,11 @@
           "critical": "No",
           "last_import_date": "11-12-2026",
           "last_allocation_date": "15-12-2026",
-          "awaiting_allocation": "0",
+          "awaiting_allocation": "43280",
           "awaiting_allocation_mt": {
-            "value": 0.0,
+            "value": 43.28,
             "unit": "MT",
-            "raw": "0.00 MT"
+            "raw": "43.28 MT"
           },
           "blocking_period": "",
           "suspension_period": "",
@@ -4139,7 +4139,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099831",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 6925.39,
             "unit": "MT",
@@ -4205,7 +4205,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099504",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 4217.06,
             "unit": "MT",
@@ -4268,7 +4268,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099604",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 1478.75,
             "unit": "MT",
@@ -4334,7 +4334,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099712",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 4094.55,
             "unit": "MT",
@@ -4400,7 +4400,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099713",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 554.14,
             "unit": "MT",
@@ -4488,7 +4488,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099605",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 33338.76,
             "unit": "MT",
@@ -4584,21 +4584,21 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099836",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 26119.93,
             "unit": "MT",
             "raw": "26119.93 MT"
           },
           "used_amount_mt": {
-            "value": 24556.99,
+            "value": 24580.06,
             "unit": "MT",
-            "raw": "24556.99 MT"
+            "raw": "24580.06 MT"
           },
           "balance_mt": {
-            "value": 1562.94,
+            "value": 1539.87,
             "unit": "MT",
-            "raw": "1562.94 MT"
+            "raw": "1539.87 MT"
           },
           "validity_period": "01-10-2026\n-\n31-12-2026",
           "origin": "European Union\nKorea, Republic of (South Korea)",
@@ -4613,25 +4613,25 @@
             "raw": "27625034.497 Kilogram"
           },
           "balance": {
-            "value": 1562943.689,
+            "value": 1539868.689,
             "unit": "Kilogram",
-            "raw": "1562943.689 Kilogram"
+            "raw": "1539868.689 Kilogram"
           },
           "used_amount": {
-            "value": 24556986.31,
+            "value": 24580061.31,
             "unit": "Kilogram",
-            "raw": "24556986.31"
+            "raw": "24580061.31"
           },
-          "utilization_pct": 94.02,
+          "utilization_pct": 94.1,
           "exhaustion_date": "",
           "critical": "Yes",
-          "last_import_date": "11-12-2026",
-          "last_allocation_date": "15-12-2026",
-          "awaiting_allocation": "23075",
+          "last_import_date": "14-12-2026",
+          "last_allocation_date": "16-12-2026",
+          "awaiting_allocation": "0",
           "awaiting_allocation_mt": {
-            "value": 23.07,
+            "value": 0.0,
             "unit": "MT",
-            "raw": "23.07 MT"
+            "raw": "0.00 MT"
           },
           "blocking_period": "",
           "suspension_period": "",
@@ -4680,7 +4680,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099832",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 117496.92,
             "unit": "MT",
@@ -4776,7 +4776,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099833",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 33783.39,
             "unit": "MT",
@@ -4818,12 +4818,12 @@
           "exhaustion_date": "01-10-2026",
           "critical": "Yes",
           "last_import_date": "01-10-2026",
-          "last_allocation_date": "07-12-2026",
-          "awaiting_allocation": "1313700",
+          "last_allocation_date": "16-12-2026",
+          "awaiting_allocation": "0",
           "awaiting_allocation_mt": {
-            "value": 1313.7,
+            "value": 0.0,
             "unit": "MT",
-            "raw": "1313.70 MT"
+            "raw": "0.00 MT"
           },
           "blocking_period": "29-10-2026\n-\n13-11-2026",
           "suspension_period": "",
@@ -4872,7 +4872,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099834",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 63925.33,
             "unit": "MT",
@@ -4968,7 +4968,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099835",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 58295.85,
             "unit": "MT",
@@ -5064,7 +5064,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099505",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 38881.49,
             "unit": "MT",
@@ -5160,21 +5160,21 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099718",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 11600.08,
             "unit": "MT",
             "raw": "11600.08 MT"
           },
           "used_amount_mt": {
-            "value": 11475.64,
+            "value": 11496.23,
             "unit": "MT",
-            "raw": "11475.64 MT"
+            "raw": "11496.23 MT"
           },
           "balance_mt": {
-            "value": 124.44,
+            "value": 103.85,
             "unit": "MT",
-            "raw": "124.44 MT"
+            "raw": "103.85 MT"
           },
           "validity_period": "01-10-2026\n-\n31-12-2026",
           "origin": "European Union\nUnited Kingdom",
@@ -5189,25 +5189,25 @@
             "raw": "11600080 Kilogram"
           },
           "balance": {
-            "value": 124443.727,
+            "value": 103853.727,
             "unit": "Kilogram",
-            "raw": "124443.727 Kilogram"
+            "raw": "103853.727 Kilogram"
           },
           "used_amount": {
-            "value": 11475636.27,
+            "value": 11496226.27,
             "unit": "Kilogram",
-            "raw": "11475636.27"
+            "raw": "11496226.27"
           },
-          "utilization_pct": 98.93,
+          "utilization_pct": 99.1,
           "exhaustion_date": "",
           "critical": "Yes",
-          "last_import_date": "11-12-2026",
-          "last_allocation_date": "15-12-2026",
-          "awaiting_allocation": "20590",
+          "last_import_date": "14-12-2026",
+          "last_allocation_date": "16-12-2026",
+          "awaiting_allocation": "0",
           "awaiting_allocation_mt": {
-            "value": 20.59,
+            "value": 0.0,
             "unit": "MT",
-            "raw": "20.59 MT"
+            "raw": "0.00 MT"
           },
           "blocking_period": "",
           "suspension_period": "",
@@ -5256,7 +5256,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099716",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 2874.21,
             "unit": "MT",
@@ -5352,7 +5352,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099715",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 2943.83,
             "unit": "MT",
@@ -5448,7 +5448,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099717",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 3150.34,
             "unit": "MT",
@@ -5544,7 +5544,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099714",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 12761.32,
             "unit": "MT",
@@ -5660,21 +5660,21 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099837",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 110698.86,
             "unit": "MT",
             "raw": "110698.86 MT"
           },
           "used_amount_mt": {
-            "value": 109625.49,
+            "value": 110460.27,
             "unit": "MT",
-            "raw": "109625.49 MT"
+            "raw": "110460.27 MT"
           },
           "balance_mt": {
-            "value": 1073.37,
+            "value": 238.59,
             "unit": "MT",
-            "raw": "1073.37 MT"
+            "raw": "238.59 MT"
           },
           "validity_period": "01-10-2026\n-\n31-12-2026",
           "origin": "European Union\nKorea, Republic of (South Korea)",
@@ -5689,25 +5689,25 @@
             "raw": "111015051.534 Kilogram"
           },
           "balance": {
-            "value": 1073372.733,
+            "value": 238592.733,
             "unit": "Kilogram",
-            "raw": "1073372.733 Kilogram"
+            "raw": "238592.733 Kilogram"
           },
           "used_amount": {
-            "value": 109625487.27,
+            "value": 110460267.27,
             "unit": "Kilogram",
-            "raw": "109625487.27"
+            "raw": "110460267.27"
           },
-          "utilization_pct": 99.03,
+          "utilization_pct": 99.78,
           "exhaustion_date": "",
           "critical": "Yes",
-          "last_import_date": "11-12-2026",
-          "last_allocation_date": "15-12-2026",
-          "awaiting_allocation": "834780",
+          "last_import_date": "14-12-2026",
+          "last_allocation_date": "16-12-2026",
+          "awaiting_allocation": "47770",
           "awaiting_allocation_mt": {
-            "value": 834.78,
+            "value": 47.77,
             "unit": "MT",
-            "raw": "834.78 MT"
+            "raw": "47.77 MT"
           },
           "blocking_period": "",
           "suspension_period": "",
@@ -5752,7 +5752,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099838",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 45749.21,
             "unit": "MT",
@@ -5795,11 +5795,11 @@
           "critical": "Yes",
           "last_import_date": "01-10-2026",
           "last_allocation_date": "04-12-2026",
-          "awaiting_allocation": "88166",
+          "awaiting_allocation": "118052",
           "awaiting_allocation_mt": {
-            "value": 88.17,
+            "value": 118.05,
             "unit": "MT",
-            "raw": "88.17 MT"
+            "raw": "118.05 MT"
           },
           "blocking_period": "05-12-2026\n-\n31-12-2026\n29-10-2026\n-\n13-11-2026",
           "suspension_period": "",
@@ -5844,21 +5844,21 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099839",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 34302.33,
             "unit": "MT",
             "raw": "34302.33 MT"
           },
           "used_amount_mt": {
-            "value": -22588.52,
+            "value": -22482.74,
             "unit": "MT",
-            "raw": "-22588.52 MT"
+            "raw": "-22482.74 MT"
           },
           "balance_mt": {
-            "value": 56890.85,
+            "value": 56785.07,
             "unit": "MT",
-            "raw": "56890.85 MT"
+            "raw": "56785.07 MT"
           },
           "validity_period": "01-10-2026\n-\n31-12-2026",
           "origin": "European Union\nUnited Kingdom",
@@ -5873,25 +5873,25 @@
             "raw": "62444507.243 Kilogram"
           },
           "balance": {
-            "value": 56890849.735,
+            "value": 56785068.735,
             "unit": "Kilogram",
-            "raw": "56890849.735 Kilogram"
+            "raw": "56785068.735 Kilogram"
           },
           "used_amount": {
-            "value": -22588519.73,
+            "value": -22482738.73,
             "unit": "Kilogram",
-            "raw": "-22588519.73"
+            "raw": "-22482738.73"
           },
-          "utilization_pct": -65.85,
+          "utilization_pct": -65.54,
           "exhaustion_date": "",
           "critical": "No",
-          "last_import_date": "11-12-2026",
-          "last_allocation_date": "15-12-2026",
-          "awaiting_allocation": "105781",
+          "last_import_date": "14-12-2026",
+          "last_allocation_date": "16-12-2026",
+          "awaiting_allocation": "78170",
           "awaiting_allocation_mt": {
-            "value": 105.78,
+            "value": 78.17,
             "unit": "MT",
-            "raw": "105.78 MT"
+            "raw": "78.17 MT"
           },
           "blocking_period": "",
           "suspension_period": "",
@@ -5936,7 +5936,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099840",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 26019.96,
             "unit": "MT",
@@ -6028,21 +6028,21 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099841",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 25510.91,
             "unit": "MT",
             "raw": "25510.91 MT"
           },
           "used_amount_mt": {
-            "value": 23172.64,
+            "value": 23618.47,
             "unit": "MT",
-            "raw": "23172.64 MT"
+            "raw": "23618.47 MT"
           },
           "balance_mt": {
-            "value": 2338.27,
+            "value": 1892.44,
             "unit": "MT",
-            "raw": "2338.27 MT"
+            "raw": "1892.44 MT"
           },
           "validity_period": "01-10-2026\n-\n31-12-2026",
           "origin": "European Union\nIndia",
@@ -6057,25 +6057,25 @@
             "raw": "38244998.56 Kilogram"
           },
           "balance": {
-            "value": 2338274.51,
+            "value": 1892443.51,
             "unit": "Kilogram",
-            "raw": "2338274.51 Kilogram"
+            "raw": "1892443.51 Kilogram"
           },
           "used_amount": {
-            "value": 23172635.49,
+            "value": 23618466.49,
             "unit": "Kilogram",
-            "raw": "23172635.49"
+            "raw": "23618466.49"
           },
-          "utilization_pct": 90.83,
+          "utilization_pct": 92.58,
           "exhaustion_date": "",
           "critical": "Yes",
-          "last_import_date": "11-12-2026",
-          "last_allocation_date": "15-12-2026",
-          "awaiting_allocation": "445831",
+          "last_import_date": "12-12-2026",
+          "last_allocation_date": "16-12-2026",
+          "awaiting_allocation": "1017",
           "awaiting_allocation_mt": {
-            "value": 445.83,
+            "value": 1.02,
             "unit": "MT",
-            "raw": "445.83 MT"
+            "raw": "1.02 MT"
           },
           "blocking_period": "",
           "suspension_period": "",
@@ -6120,21 +6120,21 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099506",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 19514.4,
             "unit": "MT",
             "raw": "19514.40 MT"
           },
           "used_amount_mt": {
-            "value": 14027.74,
+            "value": 14054.77,
             "unit": "MT",
-            "raw": "14027.74 MT"
+            "raw": "14054.77 MT"
           },
           "balance_mt": {
-            "value": 5486.66,
+            "value": 5459.63,
             "unit": "MT",
-            "raw": "5486.66 MT"
+            "raw": "5459.63 MT"
           },
           "validity_period": "01-10-2026\n-\n31-12-2026",
           "origin": "European Union\nIndia\nKorea, Republic of (South Korea)\nTürkiye\nUnited Kingdom",
@@ -6149,25 +6149,25 @@
             "raw": "19514400 Kilogram"
           },
           "balance": {
-            "value": 5486659.392,
+            "value": 5459634.392,
             "unit": "Kilogram",
-            "raw": "5486659.392 Kilogram"
+            "raw": "5459634.392 Kilogram"
           },
           "used_amount": {
-            "value": 14027740.61,
+            "value": 14054765.61,
             "unit": "Kilogram",
-            "raw": "14027740.61"
+            "raw": "14054765.61"
           },
-          "utilization_pct": 71.88,
+          "utilization_pct": 72.02,
           "exhaustion_date": "",
           "critical": "No",
-          "last_import_date": "11-12-2026",
-          "last_allocation_date": "15-12-2026",
-          "awaiting_allocation": "27025",
+          "last_import_date": "13-12-2026",
+          "last_allocation_date": "16-12-2026",
+          "awaiting_allocation": "494",
           "awaiting_allocation_mt": {
-            "value": 27.02,
+            "value": 0.49,
             "unit": "MT",
-            "raw": "27.02 MT"
+            "raw": "0.49 MT"
           },
           "blocking_period": "06-10-2026\n-\n12-10-2026",
           "suspension_period": "",
@@ -6212,7 +6212,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099606",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 23174.68,
             "unit": "MT",
@@ -6255,11 +6255,11 @@
           "critical": "Yes",
           "last_import_date": "15-10-2026",
           "last_allocation_date": "11-12-2026",
-          "awaiting_allocation": "0",
+          "awaiting_allocation": "100",
           "awaiting_allocation_mt": {
-            "value": 0.0,
+            "value": 0.1,
             "unit": "MT",
-            "raw": "0.00 MT"
+            "raw": "0.10 MT"
           },
           "blocking_period": "29-10-2026\n-\n13-11-2026",
           "suspension_period": "",
@@ -6304,21 +6304,21 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099719",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 22585.17,
             "unit": "MT",
             "raw": "22585.17 MT"
           },
           "used_amount_mt": {
-            "value": 22026.81,
+            "value": 22585.17,
             "unit": "MT",
-            "raw": "22026.81 MT"
+            "raw": "22585.17 MT"
           },
           "balance_mt": {
-            "value": 558.36,
+            "value": 0.0,
             "unit": "MT",
-            "raw": "558.36 MT"
+            "raw": "0.00 MT"
           },
           "validity_period": "01-10-2026\n-\n31-12-2026",
           "origin": "FTA partners",
@@ -6333,29 +6333,29 @@
             "raw": "22585170 Kilogram"
           },
           "balance": {
-            "value": 558358.206,
+            "value": 0.0,
             "unit": "Kilogram",
-            "raw": "558358.206 Kilogram"
+            "raw": "0 Kilogram"
           },
           "used_amount": {
-            "value": 22026811.79,
+            "value": 22585170.0,
             "unit": "Kilogram",
-            "raw": "22026811.79"
+            "raw": "22585170.0"
           },
-          "utilization_pct": 97.53,
-          "exhaustion_date": "",
+          "utilization_pct": 100.0,
+          "exhaustion_date": "14-12-2026",
           "critical": "Yes",
-          "last_import_date": "11-12-2026",
-          "last_allocation_date": "15-12-2026",
-          "awaiting_allocation": "34740",
+          "last_import_date": "14-12-2026",
+          "last_allocation_date": "16-12-2026",
+          "awaiting_allocation": "50353",
           "awaiting_allocation_mt": {
-            "value": 34.74,
+            "value": 50.35,
             "unit": "MT",
-            "raw": "34.74 MT"
+            "raw": "50.35 MT"
           },
           "blocking_period": "",
           "suspension_period": "",
-          "allocated_pct_last_allocation": "100",
+          "allocated_pct_last_allocation": "60.213",
           "associated_taric_codes": [
             "7210 20 00 00",
             "7210 30 00 00",
@@ -6396,21 +6396,21 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099720",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 1878.7,
             "unit": "MT",
             "raw": "1878.70 MT"
           },
           "used_amount_mt": {
-            "value": 135.98,
+            "value": 225.23,
             "unit": "MT",
-            "raw": "135.98 MT"
+            "raw": "225.23 MT"
           },
           "balance_mt": {
-            "value": 1742.72,
+            "value": 1653.47,
             "unit": "MT",
-            "raw": "1742.72 MT"
+            "raw": "1653.47 MT"
           },
           "validity_period": "01-10-2026\n-\n31-12-2026",
           "origin": "Egypt\nEuropean Union",
@@ -6425,25 +6425,25 @@
             "raw": "2370549.95 Kilogram"
           },
           "balance": {
-            "value": 1742724.92,
+            "value": 1653474.92,
             "unit": "Kilogram",
-            "raw": "1742724.92 Kilogram"
+            "raw": "1653474.92 Kilogram"
           },
           "used_amount": {
-            "value": 135975.08,
+            "value": 225225.08,
             "unit": "Kilogram",
-            "raw": "135975.08"
+            "raw": "225225.08"
           },
-          "utilization_pct": 7.24,
+          "utilization_pct": 11.99,
           "exhaustion_date": "",
           "critical": "No",
-          "last_import_date": "04-12-2026",
-          "last_allocation_date": "10-12-2026",
-          "awaiting_allocation": "115811",
+          "last_import_date": "14-12-2026",
+          "last_allocation_date": "16-12-2026",
+          "awaiting_allocation": "26561",
           "awaiting_allocation_mt": {
-            "value": 115.81,
+            "value": 26.56,
             "unit": "MT",
-            "raw": "115.81 MT"
+            "raw": "26.56 MT"
           },
           "blocking_period": "",
           "suspension_period": "",
@@ -6488,7 +6488,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099721",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 314.48,
             "unit": "MT",
@@ -6600,7 +6600,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099842",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 54334.43,
             "unit": "MT",
@@ -6666,7 +6666,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099843",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 41828.13,
             "unit": "MT",
@@ -6732,21 +6732,21 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099844",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 12605.9,
             "unit": "MT",
             "raw": "12605.90 MT"
           },
           "used_amount_mt": {
-            "value": 6942.68,
+            "value": 9970.47,
             "unit": "MT",
-            "raw": "6942.68 MT"
+            "raw": "9970.47 MT"
           },
           "balance_mt": {
-            "value": 5663.22,
+            "value": 2635.43,
             "unit": "MT",
-            "raw": "5663.22 MT"
+            "raw": "2635.43 MT"
           },
           "validity_period": "01-10-2026\n-\n31-12-2026",
           "origin": "European Union\nViet Nam",
@@ -6761,25 +6761,25 @@
             "raw": "12605900 Kilogram"
           },
           "balance": {
-            "value": 5663220.371,
+            "value": 2635434.371,
             "unit": "Kilogram",
-            "raw": "5663220.371 Kilogram"
+            "raw": "2635434.371 Kilogram"
           },
           "used_amount": {
-            "value": 6942679.63,
+            "value": 9970465.63,
             "unit": "Kilogram",
-            "raw": "6942679.63"
+            "raw": "9970465.63"
           },
-          "utilization_pct": 55.07,
+          "utilization_pct": 79.09,
           "exhaustion_date": "",
           "critical": "No",
-          "last_import_date": "11-12-2026",
-          "last_allocation_date": "15-12-2026",
-          "awaiting_allocation": "3027786",
+          "last_import_date": "14-12-2026",
+          "last_allocation_date": "16-12-2026",
+          "awaiting_allocation": "150",
           "awaiting_allocation_mt": {
-            "value": 3027.79,
+            "value": 0.15,
             "unit": "MT",
-            "raw": "3027.79 MT"
+            "raw": "0.15 MT"
           },
           "blocking_period": "",
           "suspension_period": "",
@@ -6798,7 +6798,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099845",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 11568.94,
             "unit": "MT",
@@ -6864,7 +6864,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099846",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 5322.29,
             "unit": "MT",
@@ -6930,21 +6930,21 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099847",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 7995.14,
             "unit": "MT",
             "raw": "7995.14 MT"
           },
           "used_amount_mt": {
-            "value": 7264.69,
+            "value": 7477.21,
             "unit": "MT",
-            "raw": "7264.69 MT"
+            "raw": "7477.21 MT"
           },
           "balance_mt": {
-            "value": 730.45,
+            "value": 517.93,
             "unit": "MT",
-            "raw": "730.45 MT"
+            "raw": "517.93 MT"
           },
           "validity_period": "01-10-2026\n-\n31-12-2026",
           "origin": "European Union\nUnited Kingdom",
@@ -6959,25 +6959,25 @@
             "raw": "7995140 Kilogram"
           },
           "balance": {
-            "value": 730445.843,
+            "value": 517931.843,
             "unit": "Kilogram",
-            "raw": "730445.843 Kilogram"
+            "raw": "517931.843 Kilogram"
           },
           "used_amount": {
-            "value": 7264694.16,
+            "value": 7477208.16,
             "unit": "Kilogram",
-            "raw": "7264694.16"
+            "raw": "7477208.16"
           },
-          "utilization_pct": 90.86,
+          "utilization_pct": 93.52,
           "exhaustion_date": "",
           "critical": "Yes",
-          "last_import_date": "11-12-2026",
-          "last_allocation_date": "15-12-2026",
-          "awaiting_allocation": "274744",
+          "last_import_date": "14-12-2026",
+          "last_allocation_date": "16-12-2026",
+          "awaiting_allocation": "271032",
           "awaiting_allocation_mt": {
-            "value": 274.74,
+            "value": 271.03,
             "unit": "MT",
-            "raw": "274.74 MT"
+            "raw": "271.03 MT"
           },
           "blocking_period": "",
           "suspension_period": "",
@@ -6996,7 +6996,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099507",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 12575.71,
             "unit": "MT",
@@ -7062,7 +7062,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099607",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 6968.09,
             "unit": "MT",
@@ -7128,21 +7128,21 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099722",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 1937.67,
             "unit": "MT",
             "raw": "1937.67 MT"
           },
           "used_amount_mt": {
-            "value": -757.05,
+            "value": -556.43,
             "unit": "MT",
-            "raw": "-757.05 MT"
+            "raw": "-556.43 MT"
           },
           "balance_mt": {
-            "value": 2694.72,
+            "value": 2494.1,
             "unit": "MT",
-            "raw": "2694.72 MT"
+            "raw": "2494.10 MT"
           },
           "validity_period": "01-10-2026\n-\n31-12-2026",
           "origin": "FTA partners",
@@ -7157,25 +7157,25 @@
             "raw": "3129718.319 Kilogram"
           },
           "balance": {
-            "value": 2694722.457,
+            "value": 2494102.457,
             "unit": "Kilogram",
-            "raw": "2694722.457 Kilogram"
+            "raw": "2494102.457 Kilogram"
           },
           "used_amount": {
-            "value": -757052.46,
+            "value": -556432.46,
             "unit": "Kilogram",
-            "raw": "-757052.46"
+            "raw": "-556432.46"
           },
-          "utilization_pct": -39.07,
+          "utilization_pct": -28.72,
           "exhaustion_date": "",
           "critical": "No",
-          "last_import_date": "11-12-2026",
-          "last_allocation_date": "15-12-2026",
-          "awaiting_allocation": "201807",
+          "last_import_date": "14-12-2026",
+          "last_allocation_date": "16-12-2026",
+          "awaiting_allocation": "22039",
           "awaiting_allocation_mt": {
-            "value": 201.81,
+            "value": 22.04,
             "unit": "MT",
-            "raw": "201.81 MT"
+            "raw": "22.04 MT"
           },
           "blocking_period": "",
           "suspension_period": "",
@@ -7194,7 +7194,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099723",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 1831.54,
             "unit": "MT",
@@ -7281,21 +7281,21 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099848",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 38352.2,
             "unit": "MT",
             "raw": "38352.20 MT"
           },
           "used_amount_mt": {
-            "value": 3789.52,
+            "value": 6890.27,
             "unit": "MT",
-            "raw": "3789.52 MT"
+            "raw": "6890.27 MT"
           },
           "balance_mt": {
-            "value": 34562.68,
+            "value": 31461.93,
             "unit": "MT",
-            "raw": "34562.68 MT"
+            "raw": "31461.93 MT"
           },
           "validity_period": "01-10-2026\n-\n31-12-2026",
           "origin": "China\nEuropean Union",
@@ -7310,25 +7310,25 @@
             "raw": "52800247.118 Kilogram"
           },
           "balance": {
-            "value": 34562678.339,
+            "value": 31461934.339,
             "unit": "Kilogram",
-            "raw": "34562678.339 Kilogram"
+            "raw": "31461934.339 Kilogram"
           },
           "used_amount": {
-            "value": 3789521.66,
+            "value": 6890265.66,
             "unit": "Kilogram",
-            "raw": "3789521.66"
+            "raw": "6890265.66"
           },
-          "utilization_pct": 9.88,
+          "utilization_pct": 17.97,
           "exhaustion_date": "",
           "critical": "No",
-          "last_import_date": "11-12-2026",
-          "last_allocation_date": "15-12-2026",
-          "awaiting_allocation": "5313064",
+          "last_import_date": "14-12-2026",
+          "last_allocation_date": "16-12-2026",
+          "awaiting_allocation": "8095735",
           "awaiting_allocation_mt": {
-            "value": 5313.06,
+            "value": 8095.73,
             "unit": "MT",
-            "raw": "5313.06 MT"
+            "raw": "8095.73 MT"
           },
           "blocking_period": "",
           "suspension_period": "",
@@ -7355,21 +7355,21 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099849",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 15211.06,
             "unit": "MT",
             "raw": "15211.06 MT"
           },
           "used_amount_mt": {
-            "value": 10210.77,
+            "value": 11124.03,
             "unit": "MT",
-            "raw": "10210.77 MT"
+            "raw": "11124.03 MT"
           },
           "balance_mt": {
-            "value": 5000.29,
+            "value": 4087.03,
             "unit": "MT",
-            "raw": "5000.29 MT"
+            "raw": "4087.03 MT"
           },
           "validity_period": "01-10-2026\n-\n31-12-2026",
           "origin": "European Union\nSerbia",
@@ -7384,25 +7384,25 @@
             "raw": "17955213.5 Kilogram"
           },
           "balance": {
-            "value": 5000294.3,
+            "value": 4087030.3,
             "unit": "Kilogram",
-            "raw": "5000294.3 Kilogram"
+            "raw": "4087030.3 Kilogram"
           },
           "used_amount": {
-            "value": 10210765.7,
+            "value": 11124029.7,
             "unit": "Kilogram",
-            "raw": "10210765.7"
+            "raw": "11124029.7"
           },
-          "utilization_pct": 67.13,
+          "utilization_pct": 73.13,
           "exhaustion_date": "",
           "critical": "No",
-          "last_import_date": "11-12-2026",
-          "last_allocation_date": "15-12-2026",
-          "awaiting_allocation": "956964",
+          "last_import_date": "14-12-2026",
+          "last_allocation_date": "16-12-2026",
+          "awaiting_allocation": "360330",
           "awaiting_allocation_mt": {
-            "value": 956.96,
+            "value": 360.33,
             "unit": "MT",
-            "raw": "956.96 MT"
+            "raw": "360.33 MT"
           },
           "blocking_period": "",
           "suspension_period": "",
@@ -7429,21 +7429,21 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099850",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 15618.02,
             "unit": "MT",
             "raw": "15618.02 MT"
           },
           "used_amount_mt": {
-            "value": 6665.93,
+            "value": 7111.96,
             "unit": "MT",
-            "raw": "6665.93 MT"
+            "raw": "7111.96 MT"
           },
           "balance_mt": {
-            "value": 8952.09,
+            "value": 8506.06,
             "unit": "MT",
-            "raw": "8952.09 MT"
+            "raw": "8506.06 MT"
           },
           "validity_period": "01-10-2026\n-\n31-12-2026",
           "origin": "European Union\nUnited Kingdom",
@@ -7458,25 +7458,25 @@
             "raw": "17411489.191 Kilogram"
           },
           "balance": {
-            "value": 8952091.947,
+            "value": 8506055.947,
             "unit": "Kilogram",
-            "raw": "8952091.947 Kilogram"
+            "raw": "8506055.947 Kilogram"
           },
           "used_amount": {
-            "value": 6665928.05,
+            "value": 7111964.05,
             "unit": "Kilogram",
-            "raw": "6665928.05"
+            "raw": "7111964.05"
           },
-          "utilization_pct": 42.68,
+          "utilization_pct": 45.54,
           "exhaustion_date": "",
           "critical": "No",
-          "last_import_date": "11-12-2026",
-          "last_allocation_date": "15-12-2026",
-          "awaiting_allocation": "446036",
+          "last_import_date": "14-12-2026",
+          "last_allocation_date": "16-12-2026",
+          "awaiting_allocation": "48539",
           "awaiting_allocation_mt": {
-            "value": 446.04,
+            "value": 48.54,
             "unit": "MT",
-            "raw": "446.04 MT"
+            "raw": "48.54 MT"
           },
           "blocking_period": "",
           "suspension_period": "",
@@ -7503,7 +7503,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099851",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 14278.53,
             "unit": "MT",
@@ -7577,21 +7577,21 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099852",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 13880.42,
             "unit": "MT",
             "raw": "13880.42 MT"
           },
           "used_amount_mt": {
-            "value": 10579.88,
+            "value": 10951.7,
             "unit": "MT",
-            "raw": "10579.88 MT"
+            "raw": "10951.70 MT"
           },
           "balance_mt": {
-            "value": 3300.54,
+            "value": 2928.72,
             "unit": "MT",
-            "raw": "3300.54 MT"
+            "raw": "2928.72 MT"
           },
           "validity_period": "01-10-2026\n-\n31-12-2026",
           "origin": "European Union\nKorea, Republic of (South Korea)",
@@ -7606,25 +7606,25 @@
             "raw": "18988291 Kilogram"
           },
           "balance": {
-            "value": 3300543.0,
+            "value": 2928723.0,
             "unit": "Kilogram",
-            "raw": "3300543 Kilogram"
+            "raw": "2928723 Kilogram"
           },
           "used_amount": {
-            "value": 10579877.0,
+            "value": 10951697.0,
             "unit": "Kilogram",
-            "raw": "10579877.0"
+            "raw": "10951697.0"
           },
-          "utilization_pct": 76.22,
+          "utilization_pct": 78.9,
           "exhaustion_date": "",
           "critical": "No",
-          "last_import_date": "10-12-2026",
-          "last_allocation_date": "14-12-2026",
-          "awaiting_allocation": "371820",
+          "last_import_date": "14-12-2026",
+          "last_allocation_date": "16-12-2026",
+          "awaiting_allocation": "0",
           "awaiting_allocation_mt": {
-            "value": 371.82,
+            "value": 0.0,
             "unit": "MT",
-            "raw": "371.82 MT"
+            "raw": "0.00 MT"
           },
           "blocking_period": "",
           "suspension_period": "",
@@ -7651,21 +7651,21 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099853",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 11752.33,
             "unit": "MT",
             "raw": "11752.33 MT"
           },
           "used_amount_mt": {
-            "value": 6222.21,
+            "value": 6630.25,
             "unit": "MT",
-            "raw": "6222.21 MT"
+            "raw": "6630.25 MT"
           },
           "balance_mt": {
-            "value": 5530.12,
+            "value": 5122.08,
             "unit": "MT",
-            "raw": "5530.12 MT"
+            "raw": "5122.08 MT"
           },
           "validity_period": "01-10-2026\n-\n31-12-2026",
           "origin": "European Union\nIndia",
@@ -7680,25 +7680,25 @@
             "raw": "16343159.388 Kilogram"
           },
           "balance": {
-            "value": 5530123.981,
+            "value": 5122076.981,
             "unit": "Kilogram",
-            "raw": "5530123.981 Kilogram"
+            "raw": "5122076.981 Kilogram"
           },
           "used_amount": {
-            "value": 6222206.02,
+            "value": 6630253.02,
             "unit": "Kilogram",
-            "raw": "6222206.02"
+            "raw": "6630253.02"
           },
-          "utilization_pct": 52.94,
+          "utilization_pct": 56.42,
           "exhaustion_date": "",
           "critical": "No",
-          "last_import_date": "30-11-2026",
-          "last_allocation_date": "02-12-2026",
-          "awaiting_allocation": "408047",
+          "last_import_date": "14-12-2026",
+          "last_allocation_date": "16-12-2026",
+          "awaiting_allocation": "1021555",
           "awaiting_allocation_mt": {
-            "value": 408.05,
+            "value": 1021.55,
             "unit": "MT",
-            "raw": "408.05 MT"
+            "raw": "1021.55 MT"
           },
           "blocking_period": "",
           "suspension_period": "",
@@ -7725,7 +7725,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099508",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 11254.86,
             "unit": "MT",
@@ -7788,7 +7788,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099608",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 6446.51,
             "unit": "MT",
@@ -7862,7 +7862,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099724",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 5977.74,
             "unit": "MT",
@@ -7936,7 +7936,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099725",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 2917.88,
             "unit": "MT",
@@ -8010,7 +8010,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099726",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 20.53,
             "unit": "MT",
@@ -8105,21 +8105,21 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099854",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 79917.56,
             "unit": "MT",
             "raw": "79917.56 MT"
           },
           "used_amount_mt": {
-            "value": 79637.46,
+            "value": 79708.11,
             "unit": "MT",
-            "raw": "79637.46 MT"
+            "raw": "79708.11 MT"
           },
           "balance_mt": {
-            "value": 280.1,
+            "value": 209.45,
             "unit": "MT",
-            "raw": "280.10 MT"
+            "raw": "209.45 MT"
           },
           "validity_period": "01-10-2026\n-\n31-12-2026",
           "origin": "European Union\nKorea, Republic of (South Korea)",
@@ -8134,25 +8134,25 @@
             "raw": "79917560 Kilogram"
           },
           "balance": {
-            "value": 280103.0,
+            "value": 209451.0,
             "unit": "Kilogram",
-            "raw": "280103 Kilogram"
+            "raw": "209451 Kilogram"
           },
           "used_amount": {
-            "value": 79637457.0,
+            "value": 79708109.0,
             "unit": "Kilogram",
-            "raw": "79637457.0"
+            "raw": "79708109.0"
           },
-          "utilization_pct": 99.65,
+          "utilization_pct": 99.74,
           "exhaustion_date": "",
           "critical": "Yes",
-          "last_import_date": "11-12-2026",
-          "last_allocation_date": "15-12-2026",
-          "awaiting_allocation": "70652",
+          "last_import_date": "14-12-2026",
+          "last_allocation_date": "16-12-2026",
+          "awaiting_allocation": "0",
           "awaiting_allocation_mt": {
-            "value": 70.65,
+            "value": 0.0,
             "unit": "MT",
-            "raw": "70.65 MT"
+            "raw": "0.00 MT"
           },
           "blocking_period": "",
           "suspension_period": "",
@@ -8179,7 +8179,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099855",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 53152.58,
             "unit": "MT",
@@ -8253,7 +8253,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099856",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 52709.57,
             "unit": "MT",
@@ -8327,7 +8327,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099857",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 23294.11,
             "unit": "MT",
@@ -8401,21 +8401,21 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099858",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 20671.86,
             "unit": "MT",
             "raw": "20671.86 MT"
           },
           "used_amount_mt": {
-            "value": 20586.11,
+            "value": 20646.71,
             "unit": "MT",
-            "raw": "20586.11 MT"
+            "raw": "20646.71 MT"
           },
           "balance_mt": {
-            "value": 85.75,
+            "value": 25.15,
             "unit": "MT",
-            "raw": "85.75 MT"
+            "raw": "25.15 MT"
           },
           "validity_period": "01-10-2026\n-\n31-12-2026",
           "origin": "European Union\nNorth Macedonia",
@@ -8430,25 +8430,25 @@
             "raw": "20671860 Kilogram"
           },
           "balance": {
-            "value": 85753.44,
+            "value": 25152.44,
             "unit": "Kilogram",
-            "raw": "85753.44 Kilogram"
+            "raw": "25152.44 Kilogram"
           },
           "used_amount": {
-            "value": 20586106.56,
+            "value": 20646707.56,
             "unit": "Kilogram",
-            "raw": "20586106.56"
+            "raw": "20646707.56"
           },
-          "utilization_pct": 99.59,
+          "utilization_pct": 99.88,
           "exhaustion_date": "",
           "critical": "Yes",
-          "last_import_date": "11-12-2026",
-          "last_allocation_date": "15-12-2026",
-          "awaiting_allocation": "60601",
+          "last_import_date": "14-12-2026",
+          "last_allocation_date": "16-12-2026",
+          "awaiting_allocation": "0",
           "awaiting_allocation_mt": {
-            "value": 60.6,
+            "value": 0.0,
             "unit": "MT",
-            "raw": "60.60 MT"
+            "raw": "0.00 MT"
           },
           "blocking_period": "",
           "suspension_period": "",
@@ -8475,7 +8475,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099859",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 8284.85,
             "unit": "MT",
@@ -8517,16 +8517,16 @@
           "exhaustion_date": "10-12-2026",
           "critical": "Yes",
           "last_import_date": "10-12-2026",
-          "last_allocation_date": "14-12-2026",
-          "awaiting_allocation": "448",
+          "last_allocation_date": "16-12-2026",
+          "awaiting_allocation": "0",
           "awaiting_allocation_mt": {
-            "value": 0.45,
+            "value": 0.0,
             "unit": "MT",
-            "raw": "0.45 MT"
+            "raw": "0.00 MT"
           },
           "blocking_period": "",
           "suspension_period": "",
-          "allocated_pct_last_allocation": "86.358",
+          "allocated_pct_last_allocation": "0",
           "associated_taric_codes": [
             "7208 51 20 00",
             "7208 51 91 00",
@@ -8549,7 +8549,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099509",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 22682.31,
             "unit": "MT",
@@ -8623,7 +8623,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099609",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 18829.77,
             "unit": "MT",
@@ -8665,12 +8665,12 @@
           "exhaustion_date": "01-10-2026",
           "critical": "No",
           "last_import_date": "01-10-2026",
-          "last_allocation_date": "15-12-2026",
-          "awaiting_allocation": "8377",
+          "last_allocation_date": "16-12-2026",
+          "awaiting_allocation": "0",
           "awaiting_allocation_mt": {
-            "value": 8.38,
+            "value": 0.0,
             "unit": "MT",
-            "raw": "8.38 MT"
+            "raw": "0.00 MT"
           },
           "blocking_period": "29-10-2026\n-\n13-11-2026",
           "suspension_period": "",
@@ -8697,21 +8697,21 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099727",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 7414.97,
             "unit": "MT",
             "raw": "7414.97 MT"
           },
           "used_amount_mt": {
-            "value": -47.03,
+            "value": -44.35,
             "unit": "MT",
-            "raw": "-47.03 MT"
+            "raw": "-44.35 MT"
           },
           "balance_mt": {
-            "value": 7462.0,
+            "value": 7459.32,
             "unit": "MT",
-            "raw": "7462.00 MT"
+            "raw": "7459.32 MT"
           },
           "validity_period": "01-10-2026\n-\n31-12-2026",
           "origin": "FTA partners",
@@ -8726,25 +8726,25 @@
             "raw": "13440836.602 Kilogram"
           },
           "balance": {
-            "value": 7462001.947,
+            "value": 7459318.947,
             "unit": "Kilogram",
-            "raw": "7462001.947 Kilogram"
+            "raw": "7459318.947 Kilogram"
           },
           "used_amount": {
-            "value": -47031.95,
+            "value": -44348.95,
             "unit": "Kilogram",
-            "raw": "-47031.95"
+            "raw": "-44348.95"
           },
-          "utilization_pct": -0.63,
+          "utilization_pct": -0.6,
           "exhaustion_date": "",
           "critical": "No",
-          "last_import_date": "11-12-2026",
-          "last_allocation_date": "15-12-2026",
-          "awaiting_allocation": "2683",
+          "last_import_date": "14-12-2026",
+          "last_allocation_date": "16-12-2026",
+          "awaiting_allocation": "21155",
           "awaiting_allocation_mt": {
-            "value": 2.68,
+            "value": 21.16,
             "unit": "MT",
-            "raw": "2.68 MT"
+            "raw": "21.16 MT"
           },
           "blocking_period": "",
           "suspension_period": "",
@@ -8771,7 +8771,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099728",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 7007.71,
             "unit": "MT",
@@ -8845,21 +8845,21 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099491",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 5260.44,
             "unit": "MT",
             "raw": "5260.44 MT"
           },
           "used_amount_mt": {
-            "value": 4842.37,
+            "value": 4891.48,
             "unit": "MT",
-            "raw": "4842.37 MT"
+            "raw": "4891.48 MT"
           },
           "balance_mt": {
-            "value": 418.07,
+            "value": 368.96,
             "unit": "MT",
-            "raw": "418.07 MT"
+            "raw": "368.96 MT"
           },
           "validity_period": "01-10-2026\n-\n31-12-2026",
           "origin": "European Union\nUnited Kingdom",
@@ -8874,25 +8874,25 @@
             "raw": "5417587 Kilogram"
           },
           "balance": {
-            "value": 418070.0,
+            "value": 368960.0,
             "unit": "Kilogram",
-            "raw": "418070 Kilogram"
+            "raw": "368960 Kilogram"
           },
           "used_amount": {
-            "value": 4842370.0,
+            "value": 4891480.0,
             "unit": "Kilogram",
-            "raw": "4842370.0"
+            "raw": "4891480.0"
           },
-          "utilization_pct": 92.05,
+          "utilization_pct": 92.99,
           "exhaustion_date": "",
           "critical": "Yes",
-          "last_import_date": "11-12-2026",
-          "last_allocation_date": "15-12-2026",
-          "awaiting_allocation": "49110",
+          "last_import_date": "12-12-2026",
+          "last_allocation_date": "16-12-2026",
+          "awaiting_allocation": "0",
           "awaiting_allocation_mt": {
-            "value": 49.11,
+            "value": 0.0,
             "unit": "MT",
-            "raw": "49.11 MT"
+            "raw": "0.00 MT"
           },
           "blocking_period": "",
           "suspension_period": "",
@@ -8929,7 +8929,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099860",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 4995.96,
             "unit": "MT",
@@ -9006,7 +9006,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099861",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 8960.7,
             "unit": "MT",
@@ -9083,7 +9083,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099862",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 6504.78,
             "unit": "MT",
@@ -9160,7 +9160,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099863",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 2378.85,
             "unit": "MT",
@@ -9237,7 +9237,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099864",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 5183.78,
             "unit": "MT",
@@ -9314,7 +9314,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099865",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 3431.79,
             "unit": "MT",
@@ -9391,21 +9391,21 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099866",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 3021.64,
             "unit": "MT",
             "raw": "3021.64 MT"
           },
           "used_amount_mt": {
-            "value": 1163.35,
+            "value": 1163.7,
             "unit": "MT",
-            "raw": "1163.35 MT"
+            "raw": "1163.70 MT"
           },
           "balance_mt": {
-            "value": 1858.29,
+            "value": 1857.94,
             "unit": "MT",
-            "raw": "1858.29 MT"
+            "raw": "1857.94 MT"
           },
           "validity_period": "01-10-2026\n-\n31-12-2026",
           "origin": "European Union\nSouth Africa",
@@ -9420,25 +9420,25 @@
             "raw": "3348019 Kilogram"
           },
           "balance": {
-            "value": 1858293.0,
+            "value": 1857939.0,
             "unit": "Kilogram",
-            "raw": "1858293 Kilogram"
+            "raw": "1857939 Kilogram"
           },
           "used_amount": {
-            "value": 1163347.0,
+            "value": 1163701.0,
             "unit": "Kilogram",
-            "raw": "1163347.0"
+            "raw": "1163701.0"
           },
-          "utilization_pct": 38.5,
+          "utilization_pct": 38.51,
           "exhaustion_date": "",
           "critical": "No",
-          "last_import_date": "04-12-2026",
-          "last_allocation_date": "08-12-2026",
-          "awaiting_allocation": "354",
+          "last_import_date": "12-12-2026",
+          "last_allocation_date": "16-12-2026",
+          "awaiting_allocation": "22214",
           "awaiting_allocation_mt": {
-            "value": 0.35,
+            "value": 22.21,
             "unit": "MT",
-            "raw": "0.35 MT"
+            "raw": "22.21 MT"
           },
           "blocking_period": "",
           "suspension_period": "",
@@ -9468,21 +9468,21 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099510",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 2806.15,
             "unit": "MT",
             "raw": "2806.15 MT"
           },
           "used_amount_mt": {
-            "value": 232.55,
+            "value": 743.66,
             "unit": "MT",
-            "raw": "232.55 MT"
+            "raw": "743.66 MT"
           },
           "balance_mt": {
-            "value": 2573.6,
+            "value": 2062.49,
             "unit": "MT",
-            "raw": "2573.60 MT"
+            "raw": "2062.49 MT"
           },
           "validity_period": "01-10-2026\n-\n31-12-2026",
           "origin": "European Union\nIndia\nIndonesia\nKorea, Republic of (South Korea)\nSouth Africa\nTürkiye",
@@ -9497,25 +9497,25 @@
             "raw": "4174599.647 Kilogram"
           },
           "balance": {
-            "value": 2573603.597,
+            "value": 2062487.597,
             "unit": "Kilogram",
-            "raw": "2573603.597 Kilogram"
+            "raw": "2062487.597 Kilogram"
           },
           "used_amount": {
-            "value": 232546.4,
+            "value": 743662.4,
             "unit": "Kilogram",
-            "raw": "232546.4"
+            "raw": "743662.4"
           },
-          "utilization_pct": 8.29,
+          "utilization_pct": 26.5,
           "exhaustion_date": "",
           "critical": "No",
-          "last_import_date": "11-12-2026",
-          "last_allocation_date": "15-12-2026",
-          "awaiting_allocation": "511116",
+          "last_import_date": "14-12-2026",
+          "last_allocation_date": "16-12-2026",
+          "awaiting_allocation": "88925",
           "awaiting_allocation_mt": {
-            "value": 511.12,
+            "value": 88.92,
             "unit": "MT",
-            "raw": "511.12 MT"
+            "raw": "88.92 MT"
           },
           "blocking_period": "",
           "suspension_period": "",
@@ -9531,7 +9531,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099610",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 572.32,
             "unit": "MT",
@@ -9604,7 +9604,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099729",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 427.29,
             "unit": "MT",
@@ -9647,11 +9647,11 @@
           "critical": "No",
           "last_import_date": "11-12-2026",
           "last_allocation_date": "15-12-2026",
-          "awaiting_allocation": "4893",
+          "awaiting_allocation": "5181",
           "awaiting_allocation_mt": {
-            "value": 4.89,
+            "value": 5.18,
             "unit": "MT",
-            "raw": "4.89 MT"
+            "raw": "5.18 MT"
           },
           "blocking_period": "",
           "suspension_period": "",
@@ -9677,7 +9677,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099492",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 13.35,
             "unit": "MT",
@@ -9762,21 +9762,21 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099867",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 13246.22,
             "unit": "MT",
             "raw": "13246.22 MT"
           },
           "used_amount_mt": {
-            "value": 13076.89,
+            "value": 13100.27,
             "unit": "MT",
-            "raw": "13076.89 MT"
+            "raw": "13100.27 MT"
           },
           "balance_mt": {
-            "value": 169.33,
+            "value": 145.95,
             "unit": "MT",
-            "raw": "169.33 MT"
+            "raw": "145.95 MT"
           },
           "validity_period": "01-10-2026\n-\n31-12-2026",
           "origin": "European Union\nTaiwan",
@@ -9791,25 +9791,25 @@
             "raw": "13375791 Kilogram"
           },
           "balance": {
-            "value": 169327.855,
+            "value": 145948.855,
             "unit": "Kilogram",
-            "raw": "169327.855 Kilogram"
+            "raw": "145948.855 Kilogram"
           },
           "used_amount": {
-            "value": 13076892.14,
+            "value": 13100271.14,
             "unit": "Kilogram",
-            "raw": "13076892.14"
+            "raw": "13100271.14"
           },
-          "utilization_pct": 98.72,
+          "utilization_pct": 98.9,
           "exhaustion_date": "",
           "critical": "Yes",
-          "last_import_date": "11-12-2026",
-          "last_allocation_date": "15-12-2026",
-          "awaiting_allocation": "23379",
+          "last_import_date": "14-12-2026",
+          "last_allocation_date": "16-12-2026",
+          "awaiting_allocation": "55935",
           "awaiting_allocation_mt": {
-            "value": 23.38,
+            "value": 55.94,
             "unit": "MT",
-            "raw": "23.38 MT"
+            "raw": "55.94 MT"
           },
           "blocking_period": "",
           "suspension_period": "",
@@ -9845,21 +9845,21 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099868",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 10107.74,
             "unit": "MT",
             "raw": "10107.74 MT"
           },
           "used_amount_mt": {
-            "value": -3050.25,
+            "value": -3015.65,
             "unit": "MT",
-            "raw": "-3050.25 MT"
+            "raw": "-3015.65 MT"
           },
           "balance_mt": {
-            "value": 13157.99,
+            "value": 13123.39,
             "unit": "MT",
-            "raw": "13157.99 MT"
+            "raw": "13123.39 MT"
           },
           "validity_period": "01-10-2026\n-\n31-12-2026",
           "origin": "China\nEuropean Union",
@@ -9874,25 +9874,25 @@
             "raw": "15854574.05 Kilogram"
           },
           "balance": {
-            "value": 13157986.113,
+            "value": 13123390.843,
             "unit": "Kilogram",
-            "raw": "13157986.113 Kilogram"
+            "raw": "13123390.843 Kilogram"
           },
           "used_amount": {
-            "value": -3050246.11,
+            "value": -3015650.84,
             "unit": "Kilogram",
-            "raw": "-3050246.11"
+            "raw": "-3015650.84"
           },
-          "utilization_pct": -30.18,
+          "utilization_pct": -29.84,
           "exhaustion_date": "",
           "critical": "No",
-          "last_import_date": "11-12-2026",
-          "last_allocation_date": "15-12-2026",
-          "awaiting_allocation": "31718",
+          "last_import_date": "14-12-2026",
+          "last_allocation_date": "16-12-2026",
+          "awaiting_allocation": "120138",
           "awaiting_allocation_mt": {
-            "value": 31.72,
+            "value": 120.14,
             "unit": "MT",
-            "raw": "31.72 MT"
+            "raw": "120.14 MT"
           },
           "blocking_period": "",
           "suspension_period": "",
@@ -9928,21 +9928,21 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099869",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 25471.04,
             "unit": "MT",
             "raw": "25471.04 MT"
           },
           "used_amount_mt": {
-            "value": 20586.04,
+            "value": 21291.94,
             "unit": "MT",
-            "raw": "20586.04 MT"
+            "raw": "21291.94 MT"
           },
           "balance_mt": {
-            "value": 4885.0,
+            "value": 4179.1,
             "unit": "MT",
-            "raw": "4885.00 MT"
+            "raw": "4179.10 MT"
           },
           "validity_period": "01-10-2026\n-\n31-12-2026",
           "origin": "European Union\nKorea, Republic of (South Korea)",
@@ -9957,25 +9957,25 @@
             "raw": "26335518.587 Kilogram"
           },
           "balance": {
-            "value": 4885004.707,
+            "value": 4179101.807,
             "unit": "Kilogram",
-            "raw": "4885004.707 Kilogram"
+            "raw": "4179101.807 Kilogram"
           },
           "used_amount": {
-            "value": 20586035.29,
+            "value": 21291938.19,
             "unit": "Kilogram",
-            "raw": "20586035.29"
+            "raw": "21291938.19"
           },
-          "utilization_pct": 80.82,
+          "utilization_pct": 83.59,
           "exhaustion_date": "",
           "critical": "No",
-          "last_import_date": "11-12-2026",
-          "last_allocation_date": "15-12-2026",
-          "awaiting_allocation": "830429",
+          "last_import_date": "14-12-2026",
+          "last_allocation_date": "16-12-2026",
+          "awaiting_allocation": "247437",
           "awaiting_allocation_mt": {
-            "value": 830.43,
+            "value": 247.44,
             "unit": "MT",
-            "raw": "830.43 MT"
+            "raw": "247.44 MT"
           },
           "blocking_period": "",
           "suspension_period": "",
@@ -10011,21 +10011,21 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099870",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 17259.54,
             "unit": "MT",
             "raw": "17259.54 MT"
           },
           "used_amount_mt": {
-            "value": 7326.83,
+            "value": 8367.38,
             "unit": "MT",
-            "raw": "7326.83 MT"
+            "raw": "8367.38 MT"
           },
           "balance_mt": {
-            "value": 9932.71,
+            "value": 8892.16,
             "unit": "MT",
-            "raw": "9932.71 MT"
+            "raw": "8892.16 MT"
           },
           "validity_period": "01-10-2026\n-\n31-12-2026",
           "origin": "European Union\nTürkiye",
@@ -10040,25 +10040,25 @@
             "raw": "19124509.76 Kilogram"
           },
           "balance": {
-            "value": 9932706.796,
+            "value": 8892158.796,
             "unit": "Kilogram",
-            "raw": "9932706.796 Kilogram"
+            "raw": "8892158.796 Kilogram"
           },
           "used_amount": {
-            "value": 7326833.2,
+            "value": 8367381.2,
             "unit": "Kilogram",
-            "raw": "7326833.2"
+            "raw": "8367381.2"
           },
-          "utilization_pct": 42.45,
+          "utilization_pct": 48.48,
           "exhaustion_date": "",
           "critical": "No",
-          "last_import_date": "10-12-2026",
-          "last_allocation_date": "14-12-2026",
-          "awaiting_allocation": "1456149",
+          "last_import_date": "14-12-2026",
+          "last_allocation_date": "16-12-2026",
+          "awaiting_allocation": "855632",
           "awaiting_allocation_mt": {
-            "value": 1456.15,
+            "value": 855.63,
             "unit": "MT",
-            "raw": "1456.15 MT"
+            "raw": "855.63 MT"
           },
           "blocking_period": "",
           "suspension_period": "",
@@ -10094,7 +10094,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099871",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 13151.64,
             "unit": "MT",
@@ -10177,21 +10177,21 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099872",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 10963.33,
             "unit": "MT",
             "raw": "10963.33 MT"
           },
           "used_amount_mt": {
-            "value": 8005.0,
+            "value": 8005.11,
             "unit": "MT",
-            "raw": "8005.00 MT"
+            "raw": "8005.11 MT"
           },
           "balance_mt": {
-            "value": 2958.33,
+            "value": 2958.22,
             "unit": "MT",
-            "raw": "2958.33 MT"
+            "raw": "2958.22 MT"
           },
           "validity_period": "01-10-2026\n-\n31-12-2026",
           "origin": "European Union\nViet Nam",
@@ -10206,25 +10206,25 @@
             "raw": "14731704.368 Kilogram"
           },
           "balance": {
-            "value": 2958325.758,
+            "value": 2958215.758,
             "unit": "Kilogram",
-            "raw": "2958325.758 Kilogram"
+            "raw": "2958215.758 Kilogram"
           },
           "used_amount": {
-            "value": 8005004.24,
+            "value": 8005114.24,
             "unit": "Kilogram",
-            "raw": "8005004.24"
+            "raw": "8005114.24"
           },
           "utilization_pct": 73.02,
           "exhaustion_date": "",
           "critical": "No",
-          "last_import_date": "10-12-2026",
-          "last_allocation_date": "14-12-2026",
-          "awaiting_allocation": "110",
+          "last_import_date": "14-12-2026",
+          "last_allocation_date": "16-12-2026",
+          "awaiting_allocation": "0",
           "awaiting_allocation_mt": {
-            "value": 0.11,
+            "value": 0.0,
             "unit": "MT",
-            "raw": "0.11 MT"
+            "raw": "0.00 MT"
           },
           "blocking_period": "",
           "suspension_period": "",
@@ -10260,21 +10260,21 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099873",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 9513.44,
             "unit": "MT",
             "raw": "9513.44 MT"
           },
           "used_amount_mt": {
-            "value": 4488.45,
+            "value": 5061.23,
             "unit": "MT",
-            "raw": "4488.45 MT"
+            "raw": "5061.23 MT"
           },
           "balance_mt": {
-            "value": 5024.99,
+            "value": 4452.21,
             "unit": "MT",
-            "raw": "5024.99 MT"
+            "raw": "4452.21 MT"
           },
           "validity_period": "01-10-2026\n-\n31-12-2026",
           "origin": "European Union\nIndia",
@@ -10289,25 +10289,25 @@
             "raw": "10462386.398 Kilogram"
           },
           "balance": {
-            "value": 5024993.756,
+            "value": 4452207.756,
             "unit": "Kilogram",
-            "raw": "5024993.756 Kilogram"
+            "raw": "4452207.756 Kilogram"
           },
           "used_amount": {
-            "value": 4488446.24,
+            "value": 5061232.24,
             "unit": "Kilogram",
-            "raw": "4488446.24"
+            "raw": "5061232.24"
           },
-          "utilization_pct": 47.18,
+          "utilization_pct": 53.2,
           "exhaustion_date": "",
           "critical": "No",
-          "last_import_date": "11-12-2026",
-          "last_allocation_date": "15-12-2026",
-          "awaiting_allocation": "615687",
+          "last_import_date": "14-12-2026",
+          "last_allocation_date": "16-12-2026",
+          "awaiting_allocation": "106356",
           "awaiting_allocation_mt": {
-            "value": 615.69,
+            "value": 106.36,
             "unit": "MT",
-            "raw": "615.69 MT"
+            "raw": "106.36 MT"
           },
           "blocking_period": "",
           "suspension_period": "",
@@ -10343,7 +10343,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099511",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 9935.34,
             "unit": "MT",
@@ -10406,7 +10406,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099611",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 8442.57,
             "unit": "MT",
@@ -10478,21 +10478,21 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099730",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 5554.25,
             "unit": "MT",
             "raw": "5554.25 MT"
           },
           "used_amount_mt": {
-            "value": -954.09,
+            "value": -889.89,
             "unit": "MT",
-            "raw": "-954.09 MT"
+            "raw": "-889.89 MT"
           },
           "balance_mt": {
-            "value": 6508.34,
+            "value": 6444.14,
             "unit": "MT",
-            "raw": "6508.34 MT"
+            "raw": "6444.14 MT"
           },
           "validity_period": "01-10-2026\n-\n31-12-2026",
           "origin": "FTA partners",
@@ -10507,25 +10507,25 @@
             "raw": "8899378.797 Kilogram"
           },
           "balance": {
-            "value": 6508340.191,
+            "value": 6444138.191,
             "unit": "Kilogram",
-            "raw": "6508340.191 Kilogram"
+            "raw": "6444138.191 Kilogram"
           },
           "used_amount": {
-            "value": -954090.19,
+            "value": -889888.19,
             "unit": "Kilogram",
-            "raw": "-954090.19"
+            "raw": "-889888.19"
           },
-          "utilization_pct": -17.18,
+          "utilization_pct": -16.02,
           "exhaustion_date": "",
           "critical": "No",
-          "last_import_date": "11-12-2026",
-          "last_allocation_date": "15-12-2026",
-          "awaiting_allocation": "143764",
+          "last_import_date": "14-12-2026",
+          "last_allocation_date": "16-12-2026",
+          "awaiting_allocation": "95977",
           "awaiting_allocation_mt": {
-            "value": 143.76,
+            "value": 95.98,
             "unit": "MT",
-            "raw": "143.76 MT"
+            "raw": "95.98 MT"
           },
           "blocking_period": "",
           "suspension_period": "",
@@ -10550,7 +10550,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099731",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 409.05,
             "unit": "MT",
@@ -10633,7 +10633,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099493",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 31.27,
             "unit": "MT",
@@ -10713,7 +10713,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099874",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 928.49,
             "unit": "MT",
@@ -10779,21 +10779,21 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099875",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 1497.03,
             "unit": "MT",
             "raw": "1497.03 MT"
           },
           "used_amount_mt": {
-            "value": 1314.13,
+            "value": 1393.29,
             "unit": "MT",
-            "raw": "1314.13 MT"
+            "raw": "1393.29 MT"
           },
           "balance_mt": {
-            "value": 182.9,
+            "value": 103.74,
             "unit": "MT",
-            "raw": "182.90 MT"
+            "raw": "103.74 MT"
           },
           "validity_period": "01-10-2026\n-\n31-12-2026",
           "origin": "European Union\nIndia",
@@ -10808,25 +10808,25 @@
             "raw": "1580097 Kilogram"
           },
           "balance": {
-            "value": 182903.0,
+            "value": 103743.0,
             "unit": "Kilogram",
-            "raw": "182903 Kilogram"
+            "raw": "103743 Kilogram"
           },
           "used_amount": {
-            "value": 1314127.0,
+            "value": 1393287.0,
             "unit": "Kilogram",
-            "raw": "1314127.0"
+            "raw": "1393287.0"
           },
-          "utilization_pct": 87.78,
+          "utilization_pct": 93.07,
           "exhaustion_date": "",
-          "critical": "No",
-          "last_import_date": "11-12-2026",
-          "last_allocation_date": "15-12-2026",
-          "awaiting_allocation": "79160",
+          "critical": "Yes",
+          "last_import_date": "14-12-2026",
+          "last_allocation_date": "16-12-2026",
+          "awaiting_allocation": "11290",
           "awaiting_allocation_mt": {
-            "value": 79.16,
+            "value": 11.29,
             "unit": "MT",
-            "raw": "79.16 MT"
+            "raw": "11.29 MT"
           },
           "blocking_period": "",
           "suspension_period": "",
@@ -10845,7 +10845,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099876",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 515.2,
             "unit": "MT",
@@ -10911,7 +10911,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099877",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 494.45,
             "unit": "MT",
@@ -10977,7 +10977,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099512",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 278.54,
             "unit": "MT",
@@ -11040,7 +11040,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099612",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 271.38,
             "unit": "MT",
@@ -11105,7 +11105,7 @@
           "start_date": "01-10-2026",
           "end_date": "31-12-2026",
           "detail_url": "quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099732",
-          "source_last_taric_update": "15-12-2026",
+          "source_last_taric_update": "16-12-2026",
           "initial_amount_mt": {
             "value": 271.23,
             "unit": "MT",
